@@ -14,8 +14,8 @@ print(rellenos)
 
 #Modificar
 
-#nuevo_relleno= input("Ingrese el nuevo relleno: ")
-#rellenos.append(nuevo_relleno)
+nuevo_relleno= input("Ingrese el nuevo relleno: ")
+rellenos.append(nuevo_relleno)
 
 #print(rellenos)
 

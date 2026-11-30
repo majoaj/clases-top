@@ -63,11 +63,8 @@ while puntos_jugador < 3 and puntos_aleatorio < 3:
 
     print(resultado)
 
-    puntos_jugador, puntos_aleatorio = puntos(
-    puntos_jugador,
-    puntos_aleatorio,
-    resultado
-)
+    puntos_jugador, puntos_aleatorio = puntos(puntos_jugador,puntos_aleatorio,resultado)
+    
     print("Puntuación es ", "jugador: ", puntos_jugador, "claudio: ", puntos_aleatorio)
 
 
